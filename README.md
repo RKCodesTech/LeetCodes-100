@@ -24,6 +24,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0001-two-sum) |
+| [0066-plus-one](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0066-plus-one) |
 | [0084-largest-rectangle-in-histogram](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0085-maximal-rectangle) |
 | [0503-next-greater-element-ii](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0503-next-greater-element-ii) |
@@ -87,4 +88,8 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0001-two-sum) |
+## Math
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0066-plus-one) |
 <!---LeetCode Topics End-->
