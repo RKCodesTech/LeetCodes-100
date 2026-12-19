@@ -27,6 +27,7 @@
 | [0066-plus-one](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0066-plus-one) |
 | [0084-largest-rectangle-in-histogram](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0085-maximal-rectangle) |
+| [0189-rotate-array](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0189-rotate-array) |
 | [0503-next-greater-element-ii](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0739-daily-temperatures) |
@@ -92,4 +93,9 @@
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0066-plus-one) |
+| [0189-rotate-array](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0189-rotate-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/RKCodesTech/LeetCodes-100/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
