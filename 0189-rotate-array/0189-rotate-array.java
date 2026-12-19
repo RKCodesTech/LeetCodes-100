@@ -9,7 +9,7 @@ class Solution {
         while (i < j) {
             int temp = nums[i];
             nums[i] = nums[j];
-            nums[j] = temp;
+            nums[j] = temp;  
             i++;
             j--;
         }
